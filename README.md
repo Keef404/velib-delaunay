@@ -14,7 +14,7 @@ SAÉ 2.02 « Exploration algorithmique d'un problème », BUT Informatique 1re a
 
 ## Équipe et rôle
 
-Projet réalisé en équipe. J'ai travaillé sur le traitement des données JSON, la triangulation de Delaunay et la cartographie avec Folium.
+Projet réalisé en équipe, dans lequel j'ai tenu un rôle important. J'ai travaillé sur le traitement des données JSON, la triangulation de Delaunay et la cartographie avec Folium.
 
 ## Stack
 

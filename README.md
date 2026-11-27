@@ -6,6 +6,8 @@ Analyse de la répartition des stations Vélib' : chargement des données ouvert
 
 ![Carte des stations](docs/captures/carte-velib.jpg)
 
+La carte produite par le projet place 1 471 stations et trace 2 925 triangles.
+
 ## Contexte
 
 SAÉ 2.02 « Exploration algorithmique d'un problème », BUT Informatique 1re année, IUT de Créteil-Vitry (UPEC), 2025.
@@ -35,6 +37,11 @@ Python, NumPy, SciPy (`scipy.spatial.Delaunay`), Matplotlib, Folium.
 4. `python source/main.py`
 
 Un graphique Matplotlib s'affiche ; après sa fermeture, `velib_stations_map.html` est créé et ouvert dans le navigateur.
+
+## Limites connues
+
+- la latitude et la longitude sont traitées comme un plan, sans projection ;
+- chaque triangle est tracé par une ligne ouverte de 3 points : seuls deux côtés sur trois sont dessinés par triangle.
 
 ## Données
 
